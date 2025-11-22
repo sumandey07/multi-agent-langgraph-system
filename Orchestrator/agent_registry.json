@@ -1,0 +1,20 @@
+{
+    "weather_agent": {
+        "id": "weather_agent",
+        "name": "Weather Agent",
+        "ws_url": "ws://localhost:8001/ws",
+        "description": "Provides weather condition of a specific place mentioned in a dummy json."
+    },
+    "trip_planner": {
+        "id": "trip_planner",
+        "name": "Trip Planner Agent",
+        "ws_url": "ws://localhost:8002/ws",
+        "description": "Create multi-day itineraries, budgets, packing lists."
+    },
+    "movie_recommender": {
+        "id": "movie_recommender",
+        "name": "Movie Recommender Agent",
+        "ws_url": "ws://localhost:8003/ws",
+        "description": "Recommend movies tailored to the user's tastes and criteria."
+    }
+}
